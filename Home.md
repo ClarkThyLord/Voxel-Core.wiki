@@ -1,4 +1,4 @@
-# Welcome to the Voxel-Core's wiki!
+# Welcome to Voxel-Core's wiki!
 > Looking for Voxel-Core's documentation? *Well you've found it!*
 
 Here you'll find everything there is to know about Voxel-Core! *Usage, documentation, tips and more can be found here.*
