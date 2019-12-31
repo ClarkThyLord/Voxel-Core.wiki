@@ -1,12 +1,12 @@
 - [Home](https://github.com/ClarkThyLord/Voxel-Core/wiki)
 - Introduction
-   - [About](https://github.com/ClarkThyLord/Voxel-Core/wiki/About)
-   - [Installing](https://github.com/ClarkThyLord/Voxel-Core/wiki/Installing)
-   - Basics
+	- [About](https://github.com/ClarkThyLord/Voxel-Core/wiki/About)
+	- [Installing](https://github.com/ClarkThyLord/Voxel-Core/wiki/Installing)
+	- Basics
 - Usage
-   - In-Engine VoxelEditor
+	- In-Engine VoxelEditor
 - Documentation
-   - VoxelSet
-   - VoxelObject
-      - VoxelMesh
-   - VoxelEditor
+	- VoxelSet
+	- VoxelObject
+		- VoxelMesh
+	- VoxelEditor
