@@ -7,7 +7,7 @@ VoxelMesh, inherits [VoxelObject](https://github.com/ClarkThyLord/Voxel-Core/wik
 ## Loading data from a Vox(MagicaVoxel) file
 ```GDScript
 var voxelobject := VoxelMesh.new()
-voxelobject.set_voxels(Voxel.vox_to_voxels([File])
+voxelobject.set_voxels(Voxel.vox_to_voxels([File]))
 add_child(voxelobject)
 ```
 
