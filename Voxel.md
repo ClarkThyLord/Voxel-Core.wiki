@@ -82,17 +82,17 @@ Voxel.set_color_side(
 
 # Setting texture and texture side
 Voxel.set_texture(
-	voxel	:	Dictionary<String, Variant>(Voxel)	=	{ 'color': Color(0, 0, 1), 'colors': { Vector3.UP : Color(0.3, 0, 0.66) }, 'data': { ... } },
+	voxel	:	Dictionary<String, Variant>(voxel)	=	{ 'color': Color(0, 0, 1), 'colors': { Vector3.UP : Color(0.3, 0, 0.66) }, 'data': { ... } },
 	texture	:	Vector2					=	Vector2(0, 1)
 )	:	void
 
 Voxel.set_texture_up(
-	voxel	:	Dictionary<String, Variant>(Voxel)	=	{ 'color': Color(0, 0, 1), 'colors': { Vector3.UP : Color(0.3, 0, 0.66) }, 'data': { ... } },
+	voxel	:	Dictionary<String, Variant>(voxel)	=	{ 'color': Color(0, 0, 1), 'colors': { Vector3.UP : Color(0.3, 0, 0.66) }, 'data': { ... } },
 	texture	:	Vector2					=	Vector2(0, 1)
 )	:	void
 
 Voxel.set_texture_side(
-	voxel	:	Dictionary<String, Variant>(Voxel)	=	{ 'color': Color(0, 0, 1), 'colors': { Vector3.UP : Color(0.3, 0, 0.66) }, 'data': { ... } },
+	voxel	:	Dictionary<String, Variant>(voxel)	=	{ 'color': Color(0, 0, 1), 'colors': { Vector3.UP : Color(0.3, 0, 0.66) }, 'data': { ... } },
 	side	:	Vector3					=	Vector3.UP,
 	texture	:	Vector2					=	Vector2(0, 1)
 )	:	void
@@ -126,45 +126,45 @@ Voxel.vox_to_voxels(
 ```GDScript
 # Generate without UV mapping
 Voxel.generate_right(
-	ST	:	SurfaceTool			=	[SurfaceTool],
-	voxel	:	Dictionary<String, Variant>	=	{ ... },
-	g1	:	Vector3				=	Vector(1,2),
-	g2	:	null|Vector3			=	Vector(3,2),
-	g3	:	null|Vector3			=	null,
-	g4	:	null|Vector3			=	Vector(4, -3)
+	ST	:	SurfaceTool				=	[SurfaceTool],
+	voxel	:	Dictionary<String, Variant>(voxel)	=	{ ... },
+	g1	:	Vector3					=	Vector(1,2),
+	g2	:	null|Vector3				=	Vector(3,2),
+	g3	:	null|Vector3				=	null,
+	g4	:	null|Vector3				=	Vector(4, -3)
 )	:	void
 
 Voxel.generate_side((
-	direction	:	Vector3				=	Vector.UP,
-	ST		:	SurfaceTool			=	[SurfaceTool],
-	voxel		:	Dictionary<String, Variant>	=	{ ... },
-	g1		:	Vector3				=	Vector(1,2),
-	g2		:	null|Vector3			=	Vector(3,2),
-	g3		:	null|Vector3			=	null,
-	g4		:	null|Vector3			=	Vector(4, -3)
+	direction	:	Vector3					=	Vector.UP,
+	ST		:	SurfaceTool				=	[SurfaceTool],
+	voxel		:	Dictionary<String, Variant>(voxel)	=	{ ... },
+	g1		:	Vector3					=	Vector(1,2),
+	g2		:	null|Vector3				=	Vector(3,2),
+	g3		:	null|Vector3				=	null,
+	g4		:	null|Vector3				=	Vector(4, -3)
 )	:	void
 
 
 ## Generate with UV mapping
 Voxel.generate_right_with_uv(
-	ST		:	SurfaceTool			=	[SurfaceTool],
-	voxel		:	Dictionary<String, Variant>	=	{ ... },
-	g1		:	Vector3				=	Vector(1,2),
-	g2		:	null|Vector3			=	Vector(3,2),
-	g3		:	null|Vector3			=	null,
-	g4		:	null|Vector3			=	Vector(4, -3)
-	uvscale		:	float				=	0.25
+	ST		:	SurfaceTool				=	[SurfaceTool],
+	voxel		:	Dictionary<String, Variant>(voxel)	=	{ ... },
+	g1		:	Vector3					=	Vector(1,2),
+	g2		:	null|Vector3				=	Vector(3,2),
+	g3		:	null|Vector3				=	null,
+	g4		:	null|Vector3				=	Vector(4, -3)
+	uvscale		:	float					=	0.25
 )	:	void
 
 Voxel.generate_side_with_uv((
-	direction	:	Vector3				=	Vector.UP,
-	ST		:	SurfaceTool			=	[SurfaceTool],
-	voxel		:	Dictionary<String, Variant>	=	{ ... },
-	g1		:	Vector3				=	Vector(1,2),
-	g2		:	null|Vector3			=	Vector(3,2),
-	g3		:	null|Vector3			=	null,
-	g4		:	null|Vector3			=	Vector(4, -3),
-	uvscale		:	float				=	0.25
+	direction	:	Vector3					=	Vector.UP,
+	ST		:	SurfaceTool				=	[SurfaceTool],
+	voxel		:	Dictionary<String, Variant>(voxel)	=	{ ... },
+	g1		:	Vector3					=	Vector(1,2),
+	g2		:	null|Vector3				=	Vector(3,2),
+	g3		:	null|Vector3				=	null,
+	g4		:	null|Vector3				=	Vector(4, -3),
+	uvscale		:	float					=	0.25
 )	:	void
 ```
 
