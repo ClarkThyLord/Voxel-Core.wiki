@@ -4,7 +4,6 @@
 - [Installing](https://github.com/ClarkThyLord/Voxel-Core/wiki/Installing)
 
 # Guide
-- [General Overview](https://github.com/ClarkThyLord/Voxel-Core/wiki/General-Overview)
 - [In-Engine VoxelEditor](https://github.com/ClarkThyLord/Voxel-Core/wiki/In-Engine-VoxelEditor)
 
 # Documentation
