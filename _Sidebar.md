@@ -8,6 +8,7 @@
 - [In-Engine VoxelEditor](https://github.com/ClarkThyLord/Voxel-Core/wiki/In-Engine-VoxelEditor)
 
 # Documentation
+- [Voxel](https://github.com/ClarkThyLord/Voxel-Core/wiki/Voxel)
 - [VoxelSet](https://github.com/ClarkThyLord/Voxel-Core/wiki/VoxelSet)
 - [VoxelObject](https://github.com/ClarkThyLord/Voxel-Core/wiki/VoxelObject)
 	- [VoxelMesh](https://github.com/ClarkThyLord/Voxel-Core/wiki/VoxelMesh)
