@@ -1,7 +1,7 @@
 - [Home](https://github.com/ClarkThyLord/Voxel-Core/wiki)
 - Introduction
-   - [About](https://github.com/ClarkThyLord/Voxel-Core#getting-voxel-core)
-   - [Installing](https://github.com/ClarkThyLord/Voxel-Core#getting-voxel-core)
+   - [About](https://github.com/ClarkThyLord/Voxel-Core/wiki/About)
+   - [Installing](https://github.com/ClarkThyLord/Voxel-Core/wiki/Installing)
    - Basics
 - Usage
    - In-Engine VoxelEditor
