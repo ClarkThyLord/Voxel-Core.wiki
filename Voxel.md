@@ -11,10 +11,20 @@ To clarify, Voxel is not what represents a voxel, but an auxiliary class for the
 ## Voxel data creation
 ```GDScript
 # Colored voxel
-Voxel.colored(Color(0, 0, 1), { Vector.UP : Color(0.3, 0, 0.66) }, { ... })   ->   { 'color': Color(0, 0, 1), 'colors': { Vector.UP : Color(0.3, 0, 0.66) }, 'data': { ... } }
+Voxel.colored(
+	color		:	Color				=	Color(0, 0, 1),
+	colors		:	Dictionary<Vector3, Color>	=	{ Vector3.UP : Color(0.3, 0, 0.66) },
+	data		:	Dictionary<Variant, Variant>	=	{ ... }
+)	->	{ 'color': Color(0, 0, 1), 'colors': { Vector3.UP : Color(0.3, 0, 0.66) }, 'data': { ... } }
 
 # Textured voxel
-Voxel.textured(Vector2(0, 2), { Vector.UP : Vector2(0, 3) }, Color(0, 1, 0), { Vector.UP : Color(0.3, 0, 0.66) }, { ... })   ->   { 'color': Color(0, 1, 0), 'colors': { Vector.UP : Color(0.3, 0, 0.66) }, 'texture': Vector2(0, 2), 'textures': { Vector.UP : Vector2(0, 3) }, 'data': { ... } }
+Voxel.textured(
+	texture		:	Vector2				=	Vector2(0, 2),
+	textures	:	Dictionary<Vector3, Vector2>	=	{ Vector3.UP : Vector2(0, 3) },
+	color		:	Color				=	Color(0, 0, 1),
+	colors		:	Dictionary<Vector3, Color>	=	{ Vector3.UP : Color(0.3, 0, 0.66) },
+	data		:	Dictionary<Variant, Variant>	=	{ ... }
+)	->	{ 'color': Color(0, 1, 0), 'colors': { Vector3.UP : Color(0.3, 0, 0.66) }, 'texture': Vector2(0, 2), 'textures': { Vector.UP : Vector2(0, 3) }, 'data': { ... } }
 ```
 
 ## Voxel data getting
