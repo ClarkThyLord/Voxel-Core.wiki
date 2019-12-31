@@ -1,4 +1,4 @@
-- Home
+- [Home](https://github.com/ClarkThyLord/Voxel-Core/wiki)
 - Introduction
    - About
    - Installing
