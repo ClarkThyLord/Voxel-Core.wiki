@@ -1,3 +1,4 @@
+- Home
 - Introduction
    - About
    - Installing
