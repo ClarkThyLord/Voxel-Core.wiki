@@ -10,6 +10,7 @@ The in-engine VoxelEditor allows for editing of [VoxelObjects](https://github.co
 	- Pan, move around the editor
 	- Add, add voxels
 	- Sub, erase voxels
+	- Swap, replace voxels
 	- Pick, select a voxel and set it as your current palette
 	- Fill, swap a bunch of targeted voxels with selected palette
 - Mirror, you're able to mirror operations over the x, y and z-axis
