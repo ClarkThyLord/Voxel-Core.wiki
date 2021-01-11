@@ -1,4 +1,4 @@
-# [Introduction](https://github.com/ClarkThyLord/Voxel-Core/wiki)
+# [Home](https://github.com/ClarkThyLord/Voxel-Core/wiki)
 
 # Editors
 - [VoxelSet Editor](https://github.com/ClarkThyLord/Voxel-Core/wiki/VoxelSet-Editor)
