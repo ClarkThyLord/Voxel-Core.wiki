@@ -1,14 +1,16 @@
-# Introduction
-- [Home](https://github.com/ClarkThyLord/Voxel-Core/wiki)
-- [About](https://github.com/ClarkThyLord/Voxel-Core/wiki/About)
-- [Installing](https://github.com/ClarkThyLord/Voxel-Core/wiki/Installing)
+# [Introduction](https://github.com/ClarkThyLord/Voxel-Core/wiki)
 
-# Guide
-- [In-Engine VoxelEditor](https://github.com/ClarkThyLord/Voxel-Core/wiki/In-Engine-VoxelEditor)
+# Editors
+- [VoxelSet Editor](https://github.com/ClarkThyLord/Voxel-Core/wiki/VoxelSet-Editor)
+- [VoxelObject Editor](https://github.com/ClarkThyLord/Voxel-Core/wiki/VoxelObject-Editor)
 
-# Documentation
+# Classes
 - [Voxel](https://github.com/ClarkThyLord/Voxel-Core/wiki/Voxel)
+- [VoxelTool](https://github.com/ClarkThyLord/Voxel-Core/wiki/VoxelTool)
 - [VoxelSet](https://github.com/ClarkThyLord/Voxel-Core/wiki/VoxelSet)
 - [VoxelObject](https://github.com/ClarkThyLord/Voxel-Core/wiki/VoxelObject)
 	- [VoxelMesh](https://github.com/ClarkThyLord/Voxel-Core/wiki/VoxelMesh)
-- [VoxelEditor](https://github.com/ClarkThyLord/Voxel-Core/wiki/VoxelEditor)
+- [Reader](https://github.com/ClarkThyLord/Voxel-Core/wiki/Reader)
+	- [Vox](https://github.com/ClarkThyLord/Voxel-Core/wiki/Vox)
+	- [Image](https://github.com/ClarkThyLord/Voxel-Core/wiki/Image)
+	- [GPL](https://github.com/ClarkThyLord/Voxel-Core/wiki/GPL)
