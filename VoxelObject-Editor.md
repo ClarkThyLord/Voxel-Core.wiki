@@ -1,8 +1,8 @@
 # About
-The VoxelObject editor allows you to create and modify voxel content within Godot.
+The VoxelObject editor allows you to easily create and modify voxel content within Godot.
 
 # Usage ([Video](https://youtu.be/d85DMiwnIFI))
-The VoxelObject editor will become visible as a bottom panel after selecting a VoxelObject in a scene tree. The editor has many keyboard shortcuts and tooltip hints to help navigate, as well as built-in support for undo redo. You will also notice that the VoxelObject editor is divided into three sections.
+The VoxelObject editor becomes visible, in the bottom panel, after selecting a VoxelObject in the scene tree. The editor has many keyboard shortcuts and tooltip hints to help navigate, as well as built-in undo redo support. You will also notice that the VoxelObject editor is divided into three sections.
 
 **Note:** You won't be able to edit voxel content until you've toggled on **editing**, _keyboard shortcut `Space`_.
 
