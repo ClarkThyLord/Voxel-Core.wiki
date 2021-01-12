@@ -1,16 +1,13 @@
 # About
-VoxelObject, inherits [MeshInstance](https://docs.godotengine.org/en/latest/classes/class_meshinstance.html), is an improvised abstract class that is not intended to be instanced, it provides a set of properties and virtual methods which normalize objects that visualize voxels, some who inherit it are: [VoxelMesh](https://github.com/ClarkThyLord/Voxel-Core/wiki/VoxelMesh)
+VoxelObject, extends MeshInstance, is a makeshift interface class that is not intended to be instanced, it provides a set of properties and virtual methods that normalize objects used to display voxels. You can easily extend and create custom objects used to display voxels by creating classes that extend VoxelObject.
 
-When modifying the voxel data, you will have the option to call on a update in each modification or, once all the modifications have been made, you can call `update` yourself; the latter is preferred. Once `update` is called, the mesh will be generated, and if set accordingly, so will the [StaticBody](https://docs.godotengine.org/en/latest/classes/class_staticbody.html).
+**Note:** *When modifying voxel content within VoxelObjects the mesh won't be updated until `update_mesh` is called.*
 
-- MeshType, type of mesh to genereate
-	- Naive/Culled, fast but mildly optimized, draws all visible faces
-	- Greedy, slow but greatly optimized, joins and reduces all possible faces and vertices
-- UVMapping, when active UV mapping shall take place according to voxel data
-- BuildStaticBody, when active a StaticBody will be added and maintained
+## [Source Code](https://github.com/ClarkThyLord/Voxel-Core/blob/master/addons/Voxel-Core/classes/VoxelObject.gd)
 
 # VoxelMesh
+The most basic voxel visualization object, use for moderate amount of voxels.
 
-**Tip:** *If you plan to create your own VoxelObject, be sure to inherit this class to use other Voxel-Core features.*
+**Note:** *VoxelMesh is declared with `class_name VoxelMesh`, which means that while Voxel-Core is active, you can access VoxelMesh from anywhere without having to load it.*
 
-[*Looking for detailed documentation of properties and functions?*](https://github.com/ClarkThyLord/Voxel-Core/blob/master/addons/Voxel-Core/src/VoxelObject.gd)
+## [Source Code](https://github.com/ClarkThyLord/Voxel-Core/blob/master/addons/Voxel-Core/classes/VoxelMesh.gd)
