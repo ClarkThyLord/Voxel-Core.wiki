@@ -1,25 +1,44 @@
-# What's the in-engine VoxelEditor, and how do I use it?
-The in-engine VoxelEditor allows for editing of [VoxelObjects](https://github.com/ClarkThyLord/Voxel-Core/wiki/VoxelObject) in-engine, offering a variety of tools and features.
+# About
+The VoxelObject editor allows you to create and modify voxel content within Godot, offering various features and options to do so.
 
-- Raw data, able to handle raw voxel data, or [VoxelSet](https://github.com/ClarkThyLord/Voxel-Core/wiki/VoxelSet) IDs when appropriate
-- Individual or area operations
-- Palettes, a primary and secondary palette
-	- Color, when a Voxel isn't set, it's the color of the voxel to use with operations
-	- Voxel, the voxel to use with operations
-- Tools, perform specific operations
-	- Pan, move around the editor
-	- Add, add voxels
-	- Sub, erase voxels
-	- Swap, replace voxels
-	- Pick, select a voxel and set it as your current palette
-	- Fill, swap a bunch of targeted voxels with selected palette
-- Mirror, you're able to mirror operations over the x, y and z-axis
-- Shortcut Keys, almost everything has it's appropriate shortcut key
-- Undo and Redo all operations
+# Usage ([Video](https://youtu.be/d85DMiwnIFI))
+Once you have selected a VoxelObject in the scene tree, the VoxelObject editor will become visible. Almost everything has keyboard shortcuts or tooltip hints to help navigate, you will also notice that the VoxelObject editor is divided into three sections.
 
-# Usage
-Simply add or select any single VoxelObject in the 3D Scene, and the VoxeEditor will appear in the bottom panel of the engine.
+**Note:** You won't be able to edit voxel content until you've toggled on **editing**, _keyboard shortcut `Space`_.
 
-# [Example Video](https://youtu.be/CLgzs6Z6BhA)
+## Tool panel _(leftmost)_
+If there is no VoxelSet attached to the selected VoxelObject, you will be prompted to either attach one or create a new one.
 
-[*Looking for detailed documentation of properties and functions?*](https://github.com/ClarkThyLord/Voxel-Core/blob/master/addons/Voxel-Core/engine/VoxelEditor.engine.gd)
+- **Tools**, _keyboard shortcut `1`_, operation to be committed
+   - **Add**, add voxels
+   - **Sub**, subtract voxels
+   - **Swap**, swap present voxels with selected palette
+   - **Fill**, fill selected voxels with selected palette
+   - **Pick**, pick selected voxel for palette
+
+- **Palette**, _keyboard shortcut `2`_, voxel with which to commit operations
+
+- **Selection mode**, _keyboard shortcut `3`_, manner by which operations are committed
+   - **Individual**, operations are committed individually; _pressing `shift` will make continues stokes_
+   - **Area**, operations are committed with selected area(s)
+   - **Extrude**, operations are committed with selected face(s); _pressing `shift` will select similar voxel face(s)_
+
+- **Color picker**, _keyboard shortcut `4`_, quickly add voxel of color to attached VoxelSet
+
+- **VoxelSet viewer**, browse voxels in attached VoxelSet and select voxel for current palette
+
+## Edit panel _(middle)_
+Here you will find various options and effects that will be applied to all voxels in the VoxelObject.
+
+- **Move**, move voxels by the set translation
+- **Center**, center voxels by the set alignment; _a value of 1.0 means align with the positive of that axis_
+- **Flip X, Y, Z**, flip voxels over axis
+- **Clear**, remove all voxels
+- **Import**, import voxels from file; _supports all Reader formats_
+
+## Config panel _(rightmost)_
+Configure the VoxelObject editor to your preference, such as: cursor color, grid color, grid visibility, etc.
+
+
+# [Source Code](https://github.com/ClarkThyLord/Voxel-Core/tree/master/addons/Voxel-Core/engine/VoxelObjectEditor)
+The VoxelObject editor is designed to be easily extended, you can quickly modify and add tools, selection modes and more; See the source code for more information.
