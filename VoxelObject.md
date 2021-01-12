@@ -9,6 +9,8 @@ When modifying the voxel data, you will have the option to call on a update in e
 - UVMapping, when active UV mapping shall take place according to voxel data
 - BuildStaticBody, when active a StaticBody will be added and maintained
 
+# VoxelMesh
+
 **Tip:** *If you plan to create your own VoxelObject, be sure to inherit this class to use other Voxel-Core features.*
 
 [*Looking for detailed documentation of properties and functions?*](https://github.com/ClarkThyLord/Voxel-Core/blob/master/addons/Voxel-Core/src/VoxelObject.gd)
