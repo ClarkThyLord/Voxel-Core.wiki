@@ -24,4 +24,4 @@ Voxel.get_face_uv(z, Vector3.UP)    -> -Vector2.ONE
 Voxel.get_face_uv(z, Vector3.RIGHT) -> Vector2(0, 0)
 ```
 
-# [Source Code](https://github.com/ClarkThyLord/Voxel-Core/blob/rework/addons/Voxel-Core/classes/Voxel.gd)
+# [Source Code](https://github.com/ClarkThyLord/Voxel-Core/blob/master/addons/Voxel-Core/classes/Voxel.gd)
